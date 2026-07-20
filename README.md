@@ -2,173 +2,137 @@
 
 ## 📌 Project Overview
 
-This end-to-end **Data Analytics** project analyzes customer shopping behavior using **Python, MySQL, and Power BI**. The project demonstrates the complete analytics workflow, including data cleaning, exploratory data analysis (EDA), database integration, SQL-based business analysis, interactive dashboard creation, business reporting, and presentation of insights.
-
-The objective is to transform raw customer shopping data into meaningful business insights that support data-driven decision-making.
+Customer Shopping Behavior Analysis is a data analytics project that explores customer purchasing patterns using Python, SQL, PostgreSQL, and Power BI. The project focuses on cleaning and analyzing customer transaction data to uncover valuable business insights and present them through an interactive dashboard.
 
 ---
 
 ## 🎯 Objectives
 
-- Clean and preprocess customer shopping data.
-- Perform Exploratory Data Analysis (EDA) using Python.
-- Store and manage data in MySQL.
-- Solve business problems using SQL queries.
+- Analyze customer purchasing behavior and spending patterns.
+- Perform data cleaning and preprocessing.
+- Conduct Exploratory Data Analysis (EDA).
+- Store and query data using PostgreSQL.
 - Build an interactive Power BI dashboard.
-- Generate business insights and recommendations.
-- Prepare a business report and project presentation.
+- Generate actionable business insights for decision-making.
 
 ---
 
-## 📂 Dataset Information
+## 🛠️ Tech Stack
 
-The dataset contains customer shopping transaction records, including:
+- Python
+- SQL
+- PostgreSQL
+- Power BI
+- Pandas
+- NumPy
+- Matplotlib
 
-- Customer Demographics
-- Product Category
+---
+
+## 📂 Dataset
+
+The dataset contains approximately **3,900 customer transactions** with information such as:
+
+- Customer ID
+- Age
+- Gender
+- Category
 - Purchase Amount
+- Subscription Status
 - Payment Method
 - Shipping Type
-- Discount Applied
-- Subscription Status
-- Purchase Frequency
+- Season
 - Review Rating
-- Order Information
+- Discount Applied
+- Promo Code Used
+- Previous Purchases
+- Frequency of Purchases
 
 ---
 
-## 🛠️ Tools & Technologies
+## 📊 Exploratory Data Analysis (EDA)
 
-- Python (Pandas, NumPy, Matplotlib)
-- MySQL
-- SQL
-- Power BI
-- Jupyter Notebook
-- Gamma
-- Git & GitHub
+Performed EDA using **Python (Pandas & Matplotlib)** to understand customer behavior and identify trends.
 
----
+### Visualizations
 
-## 🔄 Project Workflow
-
-1. Load the customer shopping dataset using Python.
-2. Clean and preprocess the data.
-3. Perform Exploratory Data Analysis (EDA).
-4. Import the cleaned dataset into MySQL.
-5. Write SQL queries to answer business questions.
-6. Build an interactive Power BI dashboard.
-7. Prepare a business report.
-8. Present insights using Gamma.
+- Revenue by Category
+- Customer Gender Distribution
+- Age Group Distribution
+- Purchase Amount Distribution
+- Subscription Status Analysis
 
 ---
 
-## 📊 Key Business Questions
+## 🗄️ SQL Analysis
 
-- Which customer segments generate the highest revenue?
-- How do shopping patterns vary by age and gender?
-- What is the impact of discounts on sales?
-- How do subscribers and non-subscribers differ in purchasing behavior?
-- Which product categories perform the best?
-- Which shipping methods are most frequently used?
-- How do customer ratings relate to purchasing behavior?
+Performed SQL queries to analyze:
 
----
-
-## 📈 Dashboard Features
-
-- Revenue Analysis
 - Customer Segmentation
-- Gender-wise Sales
+- Revenue Analysis
+- Product Performance
+- Subscription Trends
+- Age Group Spending
+- Customer Purchase Frequency
+
+---
+
+## 📈 Power BI Dashboard
+
+Designed an interactive Power BI dashboard featuring:
+
+- Total Revenue
+- Total Customers
+- Average Purchase Amount
+- Category-wise Sales
+- Gender-wise Analysis
+- Subscription Insights
 - Age Group Analysis
-- Subscriber vs Non-Subscriber Analysis
-- Product Category Performance
-- Shipping Method Analysis
-- Discount Impact Analysis
-- Interactive Filters & Slicers
-- KPI Cards
+- Interactive Filters and Slicers
 
 ---
 
-## 💡 Key Insights
+## 🔑 Key Insights
 
-- Identified customer segments contributing the highest revenue.
-- Analyzed purchasing behavior across age groups and genders.
-- Evaluated the effect of discounts on customer spending.
-- Compared subscriber and non-subscriber purchasing trends.
-- Identified top-performing product categories.
-- Analyzed shipping preferences to support operational decisions.
-
----
-
-## 📊 Business Recommendations
-
-- Develop targeted marketing campaigns for high-value customer segments.
-- Optimize discount strategies to maximize revenue.
-- Promote subscription plans to improve customer retention.
-- Focus inventory planning on high-performing product categories.
-- Enhance shipping options based on customer preferences.
-- Continuously monitor customer purchasing trends through dashboards.
+- Identified high-performing product categories.
+- Analyzed purchasing behavior across different age groups.
+- Compared customer spending by gender.
+- Evaluated subscription and repeat purchase trends.
+- Generated insights to support marketing and customer retention strategies.
 
 ---
+
 ## 📁 Project Structure
 
-```text
+```
 Customer-Shopping-Behavior-Analysis/
 │
-├── Dataset/
-├── Python/
-├── SQL/
-├── PowerBI/
-├── Report/
-├── Presentation/
-├── Images/
+├── Customer_Shopping_Behavior_Analysis.ipynb
+├── Customer_Shopping_Behavior_Dashboard.pbix
+├── Customer_Shopping_Dataset.csv
 ├── README.md
-└── LICENSE
+└── images/
+    ├── revenue_by_category.png
+    ├── gender_distribution.png
+    ├── age_group_distribution.png
+    ├── purchase_distribution.png
+    └── subscription_status.png
 ```
-
----
-
-## ▶️ How to Run the Project
-
-1. Clone this repository.
-
-```bash
-git clone https://github.com/bhaktig0210/Customer-Shopping-Behavior-Analysis.git
-```
-
-2. Install the required Python libraries.
-
-```bash
-pip install pandas numpy matplotlib psycopg2
-```
-
-3. Run the Jupyter Notebook for data cleaning and EDA.
-
-4. Import the cleaned dataset into PostgreSQL.
-
-5. Execute the SQL queries.
-
-6. Open the Power BI dashboard (`.pbix`).
-
-7. Review the business report and Gamma presentation.
 
 ---
 
 ## 🚀 Future Improvements
 
-- Integrate a live database connection.
-- Automate the ETL process.
-- Build predictive customer behavior models using Machine Learning.
-- Publish the dashboard to Power BI Service.
-- Add real-time business monitoring.
+- Deploy dashboard using Power BI Service.
+- Build a customer segmentation model using Machine Learning.
+- Create sales forecasting models.
+- Develop a Streamlit web application for interactive analysis.
 
 ---
 
 ## 👩‍💻 Author
 
-**Bhakti Khandu Ghogare**
+**Bhakti Ghogare**
 
-Aspiring Data Analyst passionate about SQL, Python, Power BI, Excel, Tableu and Business Intelligence.
-
-- **GitHub:** https://github.com/bhaktig0210
-- **LinkedIn:** www.linkedin.com/in/bhakti0210
+- LinkedIn: https://linkedin.com/in/bhaktighogare0210
+- GitHub: https://github.com/bhaktig0210
